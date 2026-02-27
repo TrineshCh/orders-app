@@ -14,6 +14,9 @@ const pool = new Pool({
   ssl: "development" === "production" ? { rejectUnauthorized: false } : false,
 })
 
+
+
+
 pool.connect((err, client, release) => {
   if (err) {
     return console.error("Error acquiring client", err.stack)
